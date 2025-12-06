@@ -1,0 +1,67 @@
+export const PharmaNomicLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 256 256"
+    width="1em"
+    height="1em"
+    {...props}
+  >
+    <path fill="none" d="M0 0h256v256H0z" />
+    <path
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={16}
+      d="M168 208a23.9 23.9 0 0 1-23.9-24.1V160H88a23.9 23.9 0 0 1-24-23.9V72l80-32v168"
+    />
+    <path
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={16}
+      d="m168 112 48-16"
+    />
+    <circle
+      cx={168}
+      cy={208}
+      r={24}
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={16}
+    />
+    <circle
+      cx={64}
+      cy={136}
+      r={24}
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={16}
+    />
+    <circle
+      cx={144}
+      cy={40}
+      r={24}
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={16}
+    />
+    <circle
+      cx={216}
+      cy={96}
+      r={24}
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={16}
+    />
+  </svg>
+);

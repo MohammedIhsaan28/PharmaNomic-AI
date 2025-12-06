@@ -1,1 +1,6 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/summarize-uploaded-pdf.ts';
+import '@/ai/flows/extract-iqvia-insights.ts';
+import '@/ai/flows/generate-report-from-molecule-data.ts';
