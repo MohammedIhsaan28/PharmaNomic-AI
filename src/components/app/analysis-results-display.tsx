@@ -1,6 +1,6 @@
 'use client';
 
-import { BarChart3, Download, FileText, Library, FileQuestion } from 'lucide-react';
+import { BarChart3, Download, FileText, Library, FileQuestion, GanttChartSquare } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
