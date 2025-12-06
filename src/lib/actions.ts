@@ -81,7 +81,7 @@ export async function runAnalysis(
         status: { step: 'done', message: 'Analysis complete.' },
         results,
         error: null,
-        formKey: prevState.formKey + 1,
+        formKey: (prevState.formKey ?? 0) + 1,
     };
   } catch (e: any) {
     return {

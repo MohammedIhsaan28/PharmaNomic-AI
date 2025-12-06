@@ -1,7 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useFormState } from 'react-dom';
+import { useEffect, useActionState } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { runAnalysis } from '@/lib/actions';
 import type { AnalysisState } from '@/lib/types';
@@ -18,7 +17,7 @@ const initialState: AnalysisState = {
 };
 
 export function AnalysisClient() {
-  const [state, formAction] = useFormState(runAnalysis, initialState);
+  const [state, formAction] = useActionState(runAnalysis, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
